@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 VIDEO_PATH = r"C:\Users\sayal\Downloads\Participant_102_BIC_L.mp4"
 MODEL_PATH = r"D:\Sayalee\Projects\Major_project\models\pose_landmarker_heavy.task"
 OUTPUT_CSV = r"D:\Sayalee\Projects\Major_project\Features\bicepcurls.csv"
-SIDE = "left"                       # the arm/side facing the camera
+SIDE = "left"                       #the arm/side facing the camera
 
 # --- filtering ---
 SG_WINDOW = 11
@@ -41,7 +41,7 @@ DROP_VEL_MAX = 250                   # S4: elbow extension speed (deg/s)
 ROM_TOP_MAX = 60                     # min elbow angle in S3 must get below this
 ROM_BOTTOM_MIN = 150                 # max elbow angle in S1 must get above this
 
-# --- persistence (ms a violation must last before it counts) ---
+# --- persistence ms
 PERSIST_MS_DEFAULT = 500
 PERSIST_MS = {
     "shrug": 300,

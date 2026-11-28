@@ -61,6 +61,11 @@ Fitonexa - The Smart Fitness Expert
 
 --- 
 
+## Final Review and Demonstration
+[![Final Demonstration](https://img.youtube.com/vi/kLX11kzo5aU/hqdefault.jpg)](https://youtu.be/kLX11kzo5aU)
+
+ 
+
 ## Problem Statement
 
 The aim of this project is to design and develop a system that solves the problem of manual and subjective assessment of physiotherapy exercises by automatically analyzing patient movement patterns using computer vision and pose estimation technology.
